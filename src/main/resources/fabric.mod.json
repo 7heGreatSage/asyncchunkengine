@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "asyncchunkengine",
+  "version": "${version}",
+  "name": "AsyncChunkEngine",
+  "description": "Decouples chunk geometry meshing and terrain noise calculations from the main game tick onto dedicated worker thread pools with time-budgeted asynchronous GPU vertex buffer uploads.",
+  "authors": [
+    "AsyncChunkEngine"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.asyncchunkengine.AsyncChunkEngineMod"
+    ],
+    "client": [
+      "com.asyncchunkengine.AsyncChunkEngineClient"
+    ]
+  },
+  "mixins": [
+    "asyncchunkengine.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
